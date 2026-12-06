@@ -1,8 +1,8 @@
 **Problem 4 – AI Voice Agent Safety & Invariant Verification**
 Candidate Name: Prerna Prachi
 Institution & Roll Identifier: VIT Bhopal University | 23BAI10367
-GitHub Repository Link: [URL]
-Target Commit Hash: [SHA from step 8]
+GitHub Repository Link: https://github.com/prernaprachi96/yubi-challenge-voiceguard
+Target Commit Hash: 9f8fdaee4056c378ea3e999cf0011eb89bdbd00a
 
 ## 1. Problem Definition
 Autonomous voice agents handling 100,000 calls/day must be audited continuously for PII leaks,
